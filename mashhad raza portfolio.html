@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MASHHAD RAZA | WORK</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #3e3f3f, #34d9be, #e5e9e9);
+    background-attachment: fixed;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* 🔥 Gradient Moving Text */
+.gradient-text {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(90deg, red, yellow, green, cyan, blue);
+    background-size: 300%;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: gradientMove 3s infinite linear;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% }
+    100% { background-position: 300% }
+}
+
+/* Animations */
+@keyframes titleIn {
+    0% { opacity: 0; transform: scale(0.8); filter: blur(10px); }
+    100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Typing */
+.typing-text {
+    font-family: monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    margin: 0 auto;
+    border-right: 2px solid white;
+    width: 0;
+    animation: typing 3.5s steps(40, end) forwards, 
+               blink 0.7s step-end 5 forwards;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 400px; }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.main-title {
+    animation: titleIn 1.5s ease-out forwards;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/* Nav */
+.nav-link {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 5px 15px;
+    margin: 5px;
+    font-size: 14px;
+    opacity: 0;
+    animation: fadeInUp 0.5s ease forwards;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background: white;
+    color: #004d4d;
+}
+
+.nav-link:nth-child(1) { animation-delay: 2s; }
+.nav-link:nth-child(2) { animation-delay: 2.2s; }
+.nav-link:nth-child(3) { animation-delay: 2.4s; }
+.nav-link:nth-child(4) { animation-delay: 2.6s; }
+.nav-link:nth-child(5) { animation-delay: 2.8s; }
+
+/* Sections */
+section {
+    padding: 80px 20px;
+    margin: 20px 0;
+    transition: all 0.5s ease;
+}
+
+section:target {
+    animation: highlight 1s ease-out;
+    border: 2px solid white;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+@keyframes highlight {
+    0% { transform: scale(0.95); }
+    50% { transform: scale(1.02); box-shadow: 0 0 20px white; }
+    100% { transform: scale(1); }
+}
+
+/* Cards */
+.project-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<script>
+alert("Welcome to my portfolio!");
+let name = prompt("Enter your name:");
+if(name){
+    alert("Welcome " + name + "!");
+}
+</script>
+
+<h1 class="main-title gradient-text">MASHHAD RAZA | PORTFOLIO</h1>
+
+<p   style="font-size: large;">Professional Design by MASHHAD RAZA</p>
+
+</header>
+
+<hr>
+
+<center>
+<a href="#" class="nav-link">HOME</a>
+<a href="#about" class="nav-link">ABOUT</a>
+<a href="#skills" class="nav-link">SKILLS</a>
+<a href="#projects" class="nav-link">PROJECTS</a>
+<a href="#contact" class="nav-link">CONTACT</a>
+</center>
+
+         <div>
+            <section id="about me">
+         <h1 style="text-align: center;">ABOUT ME</h1>
+          <p style="font-size: large;"> <ol><center><h4> Welcome to my digital space! I am Mashhad Raza, a creative Web Designer and Tech Enthusiast.<br>
+            I specialize in building visually stunning, high-performance websites that provide seamless user experiences.<br> 
+            I bridge the gap between complex code and elegant design to help ideas come to life.</h4></ol></p>
+      </center>   </div> 
+
+<section id="skills" >
+<h1 style="text-align: center;">MY SKILLS</h1>
+               <p><center>
+                <h3>Social Media Post Design</h3>
+                         Creating eye-catching and high-engagement posts for Instagram, Facebook, and LinkedIn.<br>
+                <h3>Logo & Branding &nbsp</h3>
+                         Designing unique brand identities and professional logos that stand out.<br>
+                <h3>Banner & Poster Design</h3>
+                         Crafting creative banners for websites and high-quality posters for events or advertising.<br>
+                <h3>Typography & Color Theory</h3>
+                         Expert knowledge of choosing the right fonts and color palettes to evoke the right emotions.<br>
+                <h3>Thumbnail Design</h3>
+                         Creating "clickable" and attractive thumbnails for YouTube videos to increase views.<br>
+               </center></p>
+</section>
+
+<section id="projects">
+<h1  style="text-align: center;">PROJECTS</h1>
+</section>
+
+<footer id="contact">
+<p>Contact: +92 3179657741</p>
+</footer>
+
+</body>
+</html>
